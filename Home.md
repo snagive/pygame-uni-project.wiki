@@ -1,4 +1,3 @@
-
 # Space Shooter Game Documentation
 
 ## 1. Game Title
@@ -7,7 +6,7 @@
 ---
 
 ## 2. Game Description
-Space Shooter Game is a 2D game built with Python and Pygame where the player controls a spaceship at the bottom of the screen. The objective is to shoot and destroy incoming enemies descending from the top of the screen. The game ends when an enemy reaches the player's level. The player earns points for each enemy destroyed, and the score is tracked throughout gameplay. 
+Space Shooter Game is a 2D game built with Python and Pygame. The player controls a spaceship which is at the bottom of the game window. The objective is to shoot and destroy incoming enemies descending from the top of the screen. The game ends when an enemy reaches the level of the player. The player earns points for each enemy destroyed, and the score is tracked throughout the gameplay. 
 
 ---
 
@@ -40,8 +39,8 @@ Space Shooter Game is a 2D game built with Python and Pygame where the player co
   - Pygame is initialized, and the game window is set up.
   - Background, player, enemy, bullet images are loaded from specified directories.
 - **Player Controls**:
-  - The player moves left and right using the left and right arrow keys.
-  - The space bar is used to shoot bullets.
+  - The player moves left and right using the left arrow and right arrow keys.
+  - The space bar key is used to shoot bullets.
 - **Bullet Mechanics**:
   - Bullet moves upward from the player's position and resets when it reaches the top.
 - **Enemy Mechanics**:
@@ -73,10 +72,10 @@ Space Shooter Game is a 2D game built with Python and Pygame where the player co
 +-----------------+
 
 ### Game Flow
-- The player starts the game and moves left or right using the arrow keys.
+- The player starts the game and moves left and right using the arrow keys.
 - Enemies descend from the top of the screen, and the player must shoot them with bullets.
 - Each enemy defeated increases the player's score.
-- If an enemy reaches the bottom of the screen (player's position), the game ends.
+- If an enemy reaches the bottom of the game window (player's position), the game ends.
 
 ## 6. Testing Plan
 
