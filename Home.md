@@ -59,7 +59,7 @@ Space Shooter Game is a 2D game built with Python and Pygame. The player control
 - The player's ship is positioned at the bottom center of the screen.
 
 ### Class Diagram (UML)
-+-----------------+           +----------------+
+`+-----------------+           +----------------+
 |    Player       |           |     Enemy      |
 +-----------------+           +----------------+
 | - position (x, y) |        | - position (x, y) |
@@ -69,7 +69,7 @@ Space Shooter Game is a 2D game built with Python and Pygame. The player control
 | + move(direction) |        | + move_down()   |
 | + shoot()         |        | + check_collision() |
 | + update_score()  |        +----------------+
-+-----------------+
++-----------------+`
 
 ### Game Flow
 - The player starts the game and moves left and right using the arrow keys.
